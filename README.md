@@ -1,4 +1,7 @@
 # SENJA GP — Last Light Grand Prix
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/serauis/best-racing-game-20261202-2000/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/serauis/best-racing-game-20261202-2000/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
 A complete top-down browser racing game: three laps around a curling-comet
 coastal circuit at sunset, against seven AI rivals. It is the last race
